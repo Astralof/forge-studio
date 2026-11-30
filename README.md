@@ -7,14 +7,14 @@ Du arbeitest in einem Chat, Forge verteilt die Arbeit an **Claude Code**, **Chat
 
 ## Download
 
-**Aktuelle Version: 0.13.1**
+**Aktuelle Version: 0.14.0**
 
 | System | Download |
 |---|---|
-| Windows 10/11 – Installer (empfohlen) | [**ForgeStudio-0.13.1-windows-x64-setup.exe**](https://github.com/Astralof/forge-studio/releases/download/v0.13.1/ForgeStudio-0.13.1-windows-x64-setup.exe) |
-| Windows – portabel, ohne Installation | [**ForgeStudio-0.13.1-windows-x64-portable.zip**](https://github.com/Astralof/forge-studio/releases/download/v0.13.1/ForgeStudio-0.13.1-windows-x64-portable.zip) |
-| Linux – AppImage | [**ForgeStudio-0.13.1-linux-x86_64.AppImage**](https://github.com/Astralof/forge-studio/releases/download/v0.13.1/ForgeStudio-0.13.1-linux-x86_64.AppImage) |
-| Ubuntu/Debian – Paket | [**forge-studio_0.13.1_amd64.deb**](https://github.com/Astralof/forge-studio/releases/download/v0.13.1/forge-studio_0.13.1_amd64.deb) |
+| Windows 10/11 – Installer (empfohlen) | [**ForgeStudio-0.14.0-windows-x64-setup.exe**](https://github.com/Astralof/forge-studio/releases/download/v0.14.0/ForgeStudio-0.14.0-windows-x64-setup.exe) |
+| Windows – portabel, ohne Installation | [**ForgeStudio-0.14.0-windows-x64-portable.zip**](https://github.com/Astralof/forge-studio/releases/download/v0.14.0/ForgeStudio-0.14.0-windows-x64-portable.zip) |
+| Linux – AppImage | [**ForgeStudio-0.14.0-linux-x86_64.AppImage**](https://github.com/Astralof/forge-studio/releases/download/v0.14.0/ForgeStudio-0.14.0-linux-x86_64.AppImage) |
+| Ubuntu/Debian – Paket | [**forge-studio_0.14.0_amd64.deb**](https://github.com/Astralof/forge-studio/releases/download/v0.14.0/forge-studio_0.14.0_amd64.deb) |
 
 Ältere Versionen und Prüfsummen: [alle Releases](https://github.com/Astralof/forge-studio/releases)
 
@@ -24,6 +24,7 @@ Danach aktualisiert sich Forge selbst – du musst hier nicht wieder vorbeischau
 
 ## Was Forge kann
 
+- **Gespräche wie in T3:** Links die Gesprächsliste (was dich braucht oben, Altes und Automatisches eingeklappt), rechts genau ein Gespräch; Nachrichten setzen das offene Gespräch fort, Strg+N beginnt ein neues. KI und Modus („Nur lesen“) wählst du am Eingabefeld, geänderte Dateien prüfst und übernimmst du direkt unter der Antwort.
 - **Ein Chat für alles:** Forge entscheidet regelbasiert, wer eine Nachricht bearbeitet (Claude, ChatGPT oder die lokale KI), teilt gemischte Wünsche auf und zeigt an deiner Nachricht, ob sie wartet, läuft oder fertig ist. An jeder fertigen Antwort: **„✓ Übernehmen“** oder **„↩ Antworten / anpassen“**. Bilder fügst du mit Strg+V ein.
 - **Nebenfrage (/btw):** Beginnt eine Chat-Nachricht mit `/btw ` (oder Knopf **„❔ Nebenfrage“**), geht sie nicht in den laufenden Auftrag, sondern startet als eigener, **nur lesender** Auftrag parallel – ohne die laufende Claude-Sitzung fortzusetzen. Antwortet Claude (Abo); ist Claude im Abo-Limit, ChatGPT (Codex), sonst die lokale KI. Die Antwort steht als „❔ Nebenfrage“ markiert im Chat; Forge pflegt danach weder Roadmap noch Doku, startet keine Codex-Gegenprüfung und keine Übergaben.
 - **Suche überall (Strg+K):** Strg+K (Mac: Cmd+K) öffnet von jeder Seite aus die Suche über alle Projekte, Aufträge, Chat-Nachrichten, Freigaben und die Seiten der App. Ab 2 Zeichen, alle Wörter müssen vorkommen, max. 50 Treffer gruppiert mit Projekt, Datum und Ausschnitt. ↑/↓ wählen, Enter springt hin (Projekt wird aktiv, Auftrag im Chat, Freigabe-Karte), Esc schließt. Strg+F sucht weiterhin nur im offenen Chat.
@@ -31,7 +32,7 @@ Danach aktualisiert sich Forge selbst – du musst hier nicht wieder vorbeischau
 - **Freigaben & Entscheidungen:** Rückfragen der Agenten werden zu Entscheidungskarten (auch „Nicht jetzt entscheiden“); Assets, Sounds und Änderungen gibst du je Datei frei oder lehnst sie ab.
 - **Sicher arbeiten lassen:** Schreib-Aufträge laufen in einer Arbeitskopie mit Änderungsprüfung, jede Datei wird vor einer Änderung gesichert, Löschen/Umbenennen braucht ein eigenes Recht, und nach jeder Änderung laufen automatisch die betroffenen Tests (ohne Token-Kosten).
 - **Godot:** Spiel starten, Tests, KI-Demo mit Aufnahme und Prüfung, Installer per Knopf. Optional verbindet Forge Claude mit dem **laufenden Godot-Editor** (MCP), damit Szenen über den Editor statt als Text geändert werden.
-- **KI-Blindtest:** Eine KI spielt dein Spiel wie ein neuer Spieler – nur Bildschirmfotos, Maus und Tastatur, keine Anleitung – und protokolliert, was sie versteht und wo sie hängen bleibt, mit Bewertung 0–10 je Bereich. Spieler: ChatGPT (Codex), Claude oder eine lokale KI mit Bildverständnis. Das Spiel braucht dafür eine kleine Schnittstelle (docs/FORGE_BLINDTEST.md).
+- **KI-Blindtest:** Eine KI spielt dein Spiel wie ein neuer Spieler – nur Bildschirmfotos, Maus und Tastatur, keine Anleitung – und protokolliert, was sie versteht und wo sie hängen bleibt, mit Bewertung 0–10 je Bereich. Danach mit einem Klick: neuer Lauf mit dem gelernten Wissen oder die Stolpersteine als Auftrag an Codex/Claude. Spieler: ChatGPT (Codex), Claude oder eine lokale KI mit Bildverständnis. Das Spiel braucht dafür eine kleine Schnittstelle (docs/FORGE_BLINDTEST.md).
 - **Bilder lokal erzeugen (ComfyUI):** Z-Image Turbo und FLUX.2 klein – nur Modelle, die für ein verkauftes Spiel lizenziert sind; Ergebnisse kommen als Freigabe-Karte.
 - **KI-Herkunft & Steam:** Forge liest aus KI-Bildern Modell, Prompt und Lizenz, prüft sie für den Verkauf und erzeugt den Text für Steams Angabe zu KI-Inhalten.
 - **Projekt-Überblick:** Roadmap und Meilensteine, Konzept, Graph, Verlauf, Code & Git, Medien-Browser mit Vorschau (Bilder, 3D, Ton, Video).
