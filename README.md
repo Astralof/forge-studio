@@ -7,14 +7,14 @@ Du arbeitest in einem Chat, Forge verteilt die Arbeit an **Claude Code**, **Chat
 
 ## Download
 
-**Aktuelle Version: 0.15.1**
+**Aktuelle Version: 0.16.0**
 
 | System | Download |
 |---|---|
-| Windows 10/11 – Installer (empfohlen) | [**ForgeStudio-0.15.1-windows-x64-setup.exe**](https://github.com/Astralof/forge-studio/releases/download/v0.15.1/ForgeStudio-0.15.1-windows-x64-setup.exe) |
-| Windows – portabel, ohne Installation | [**ForgeStudio-0.15.1-windows-x64-portable.zip**](https://github.com/Astralof/forge-studio/releases/download/v0.15.1/ForgeStudio-0.15.1-windows-x64-portable.zip) |
-| Linux – AppImage | [**ForgeStudio-0.15.1-linux-x86_64.AppImage**](https://github.com/Astralof/forge-studio/releases/download/v0.15.1/ForgeStudio-0.15.1-linux-x86_64.AppImage) |
-| Ubuntu/Debian – Paket | [**forge-studio_0.15.1_amd64.deb**](https://github.com/Astralof/forge-studio/releases/download/v0.15.1/forge-studio_0.15.1_amd64.deb) |
+| Windows 10/11 – Installer (empfohlen) | [**ForgeStudio-0.16.0-windows-x64-setup.exe**](https://github.com/Astralof/forge-studio/releases/download/v0.16.0/ForgeStudio-0.16.0-windows-x64-setup.exe) |
+| Windows – portabel, ohne Installation | [**ForgeStudio-0.16.0-windows-x64-portable.zip**](https://github.com/Astralof/forge-studio/releases/download/v0.16.0/ForgeStudio-0.16.0-windows-x64-portable.zip) |
+| Linux – AppImage | [**ForgeStudio-0.16.0-linux-x86_64.AppImage**](https://github.com/Astralof/forge-studio/releases/download/v0.16.0/ForgeStudio-0.16.0-linux-x86_64.AppImage) |
+| Ubuntu/Debian – Paket | [**forge-studio_0.16.0_amd64.deb**](https://github.com/Astralof/forge-studio/releases/download/v0.16.0/forge-studio_0.16.0_amd64.deb) |
 
 Ältere Versionen und Prüfsummen: [alle Releases](https://github.com/Astralof/forge-studio/releases)
 
